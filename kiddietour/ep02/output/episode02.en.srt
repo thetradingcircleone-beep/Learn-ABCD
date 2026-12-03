@@ -1,0 +1,404 @@
+1
+00:00:09,700 --> 00:00:12,141
+Elly: Hello, little explorers!
+
+2
+00:00:12,591 --> 00:00:15,293
+Elly: Are you ready for a colourful adventure?
+
+3
+00:00:17,743 --> 00:00:18,938
+Rio: Hi! I'm Rio!
+
+4
+00:00:20,788 --> 00:00:22,089
+Mia: Hello! I'm Mia!
+
+5
+00:00:24,139 --> 00:00:25,874
+Leo: I'm Leo! Roar!
+
+6
+00:00:27,724 --> 00:00:29,868
+Gigi: And I'm Gigi! Hee hee!
+
+7
+00:00:30,718 --> 00:00:31,847
+Everyone: Yaaaaay!
+
+8
+00:00:33,897 --> 00:00:37,314
+Elly: Today, we are going to learn about colours!
+
+9
+00:00:37,764 --> 00:00:39,467
+Mia: Colours are everywhere!
+
+10
+00:00:39,917 --> 00:00:41,403
+Leo: I love colours!
+
+11
+00:00:53,453 --> 00:00:56,358
+Elly: Wow! Look at that beautiful rainbow!
+
+12
+00:00:56,808 --> 00:00:58,618
+Gigi: Ooh! It's so pretty!
+
+13
+00:00:59,068 --> 00:01:01,019
+Leo: It has so many colours!
+
+14
+00:01:01,469 --> 00:01:03,629
+Mia: Let's discover all the colours!
+
+15
+00:01:04,079 --> 00:01:06,175
+Rio: Come on, friends! Let's go!
+
+16
+00:01:08,925 --> 00:01:11,170
+Everyone: Let's go! Let's go!
+
+17
+00:01:22,720 --> 00:01:26,586
+Elly: Wow! Look, friends! So many things!
+
+18
+00:01:28,236 --> 00:01:31,065
+Elly: Red! Red! This is RED!
+
+19
+00:01:32,115 --> 00:01:34,262
+Leo: Red like an apple! Yum!
+
+20
+00:01:34,712 --> 00:01:36,639
+Mia: Look! A pretty red flower!
+
+21
+00:01:37,089 --> 00:01:39,301
+Rio: And a red toy car! Vroom, vroom!
+
+22
+00:01:41,351 --> 00:01:43,066
+Mia: Let's count the balloons!
+
+23
+00:01:43,516 --> 00:01:44,550
+Everyone: One!
+
+24
+00:01:45,300 --> 00:01:46,226
+Everyone: Two!
+
+25
+00:01:46,976 --> 00:01:47,963
+Everyone: Three!
+
+26
+00:01:48,813 --> 00:01:50,198
+Mia: Three red balloons!
+
+27
+00:01:51,448 --> 00:01:53,796
+Gigi: R, E, D. Red!
+
+28
+00:01:55,046 --> 00:01:56,513
+Elly: Can you say red?
+
+29
+00:01:59,963 --> 00:02:00,920
+Everyone: RED!
+
+30
+00:02:10,370 --> 00:02:12,258
+Mia: Look! Everything is BLUE!
+
+31
+00:02:13,308 --> 00:02:16,364
+Elly: Splish! Splash! Hee hee!
+
+32
+00:02:17,414 --> 00:02:18,504
+Rio: Blue like the ocean!
+
+33
+00:02:18,954 --> 00:02:21,325
+Gigi: Blue fish! Swish, swish!
+
+34
+00:02:21,775 --> 00:02:24,678
+Leo: And a blue butterfly! Flutter, flutter!
+
+35
+00:02:25,128 --> 00:02:27,654
+Mia: Blue clouds, and a blue ball, too!
+
+36
+00:02:29,704 --> 00:02:31,283
+Gigi: Let's count the fish!
+
+37
+00:02:31,733 --> 00:02:32,766
+Everyone: One!
+
+38
+00:02:33,516 --> 00:02:34,442
+Everyone: Two!
+
+39
+00:02:35,192 --> 00:02:36,180
+Everyone: Three!
+
+40
+00:02:37,030 --> 00:02:38,356
+Gigi: Three blue fish!
+
+41
+00:02:39,606 --> 00:02:41,046
+Rio: B, L, U, E. Blue!
+
+42
+00:02:42,296 --> 00:02:43,636
+Mia: Can you say blue?
+
+43
+00:02:47,086 --> 00:02:48,104
+Everyone: BLUE!
+
+44
+00:02:57,554 --> 00:02:59,470
+Gigi: Yellow like the sunshine!
+
+45
+00:02:59,920 --> 00:03:01,569
+Elly: Yay! YELLOW!
+
+46
+00:03:03,019 --> 00:03:04,795
+Leo: A yummy yellow banana!
+
+47
+00:03:05,245 --> 00:03:07,869
+Mia: And bright, twinkly yellow stars!
+
+48
+00:03:08,319 --> 00:03:10,256
+Rio: Big yellow sunflowers, too!
+
+49
+00:03:12,306 --> 00:03:14,183
+Leo: Let's count the stars!
+
+50
+00:03:14,633 --> 00:03:15,667
+Everyone: One!
+
+51
+00:03:16,417 --> 00:03:17,343
+Everyone: Two!
+
+52
+00:03:18,093 --> 00:03:19,080
+Everyone: Three!
+
+53
+00:03:19,930 --> 00:03:21,734
+Leo: Three yellow stars!
+
+54
+00:03:22,984 --> 00:03:26,488
+Mia: Y, E, L, L, O, W. Yellow!
+
+55
+00:03:27,738 --> 00:03:28,855
+Rio: Can you say yellow?
+
+56
+00:03:32,305 --> 00:03:33,389
+Everyone: YELLOW!
+
+57
+00:03:42,839 --> 00:03:45,219
+Leo: Wheee! Soft green grass!
+
+58
+00:03:46,169 --> 00:03:48,807
+Elly: Green! Green! Green!
+
+59
+00:03:49,257 --> 00:03:50,813
+Mia: Green like the trees!
+
+60
+00:03:51,263 --> 00:03:53,952
+Rio: Look! A little green frog! Ribbit, ribbit!
+
+61
+00:03:54,402 --> 00:03:56,427
+Gigi: And green leaves falling down!
+
+62
+00:03:58,477 --> 00:03:59,852
+Rio: Let's count the frogs!
+
+63
+00:04:00,302 --> 00:04:01,335
+Everyone: One!
+
+64
+00:04:02,085 --> 00:04:03,011
+Everyone: Two!
+
+65
+00:04:03,761 --> 00:04:04,749
+Everyone: Three!
+
+66
+00:04:05,599 --> 00:04:06,818
+Rio: Three green frogs!
+
+67
+00:04:08,068 --> 00:04:10,590
+Leo: G, R, E, E, N. Green!
+
+68
+00:04:11,840 --> 00:04:13,323
+Elly: Can you say green?
+
+69
+00:04:16,773 --> 00:04:17,881
+Everyone: GREEN!
+
+70
+00:04:22,731 --> 00:04:24,366
+Rio: Now, let's play a colour game!
+
+71
+00:04:26,316 --> 00:04:28,203
+Mia: Look at these four things!
+
+72
+00:04:29,453 --> 00:04:30,830
+Rio: Can you find something RED?
+
+73
+00:04:34,480 --> 00:04:36,983
+Mia: That's right! The apple is RED!
+
+74
+00:04:41,033 --> 00:04:42,978
+Mia: Can you find something BLUE?
+
+75
+00:04:46,628 --> 00:04:48,952
+Elly: Yes! The fish is BLUE!
+
+76
+00:04:53,002 --> 00:04:54,848
+Leo: Can you find something YELLOW?
+
+77
+00:04:58,498 --> 00:05:00,589
+Gigi: Hooray! The sun is YELLOW!
+
+78
+00:05:04,639 --> 00:05:06,317
+Gigi: Can you find something GREEN?
+
+79
+00:05:09,967 --> 00:05:12,274
+Rio: Great job! The frog is GREEN!
+
+80
+00:05:14,724 --> 00:05:16,995
+Elly: You are a colour superstar!
+
+81
+00:05:21,945 --> 00:05:25,605
+Elly: It's rhyme time! Let's say a colour rhyme!
+
+82
+00:05:26,855 --> 00:05:29,811
+Leo: Red is an apple, crunchy and sweet!
+
+83
+00:05:30,861 --> 00:05:33,758
+Mia: Blue is the ocean, splashing my feet!
+
+84
+00:05:34,808 --> 00:05:37,795
+Gigi: Yellow is the sunshine, warm and bright!
+
+85
+00:05:38,845 --> 00:05:41,925
+Rio: Green is the grass, so soft and light!
+
+86
+00:05:42,975 --> 00:05:45,610
+Everyone: Colours, colours, everywhere!
+
+87
+00:05:47,060 --> 00:05:49,211
+Elly: Now you say it with us!
+
+88
+00:05:50,261 --> 00:05:53,488
+Everyone: Red is an apple, crunchy and sweet!
+
+89
+00:05:55,338 --> 00:05:58,475
+Everyone: Blue is the ocean, splashing my feet!
+
+90
+00:06:00,325 --> 00:06:03,654
+Everyone: Yellow is the sunshine, warm and bright!
+
+91
+00:06:05,504 --> 00:06:08,983
+Everyone: Green is the grass, so soft and light!
+
+92
+00:06:10,833 --> 00:06:13,467
+Everyone: Colours, colours, everywhere!
+
+93
+00:06:20,417 --> 00:06:23,564
+Elly: We learned so many beautiful colours today!
+
+94
+00:06:24,514 --> 00:06:25,366
+Leo: Red!
+
+95
+00:06:26,316 --> 00:06:26,933
+Mia: Blue!
+
+96
+00:06:27,883 --> 00:06:28,780
+Gigi: Yellow!
+
+97
+00:06:29,730 --> 00:06:30,533
+Rio: Green!
+
+98
+00:06:31,983 --> 00:06:33,830
+Everyone: Learning is FUN!
+
+99
+00:06:36,780 --> 00:06:38,766
+Mia: Thank you for playing with us!
+
+100
+00:06:39,216 --> 00:06:42,532
+Elly: See you next time, little explorers!
+
+101
+00:06:42,982 --> 00:06:44,244
+Everyone: Bye-bye!
+
