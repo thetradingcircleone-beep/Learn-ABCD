@@ -28,7 +28,8 @@ ACTION = {
 
 
 def tc(x):
-    return f'{int(x // 60)}:{x % 60:04.1f}'
+    x = round(x, 1)
+    return f'{int(x // 60)}:{x - 60 * int(x // 60):04.1f}'
 
 
 out = ['# KiddieTour Ep. 2 - Timecoded Script', '',

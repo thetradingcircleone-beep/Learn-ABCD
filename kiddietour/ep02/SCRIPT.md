@@ -73,8 +73,8 @@ Runtime **6:54.0** - generated from `build/timeline.json` (the same timeline tha
 | 1:51.4 | **Gigi** | "R, E, D. Red!" |
 | 1:55.0 | **Elly** | "Can you say red?" |
 | 1:57.0 | - | *Pause 3s for viewers to answer (countdown timer)* |
-| 1:60.0 | - | *Giant bouncing colour word (red)* |
-| 1:60.0 | **Everyone** | "RED!" |
+| 2:00.0 | - | *Giant bouncing colour word (red)* |
+| 2:00.0 | **Everyone** | "RED!" |
 | 2:01.4 | - | *Confetti cannons burst* |
 | 2:01.4 | All | *happy jump* |
 | 2:03.8 | - | *Rainbow iris wipe to next scene* |
