@@ -293,6 +293,7 @@ class Episode:
         sh = Image.new('L', (300, 80), 0); ImageDraw.Draw(sh).ellipse((20, 15, 280, 65), fill=120)
         self.shadow = sh.filter(ImageFilter.GaussianBlur(9))
         self.cam = self._camera_track()
+        self.q_pos = (W / 2, 520)  # where the answer countdown sits outside the game scene
 
     # ---- lookups
     def scene_at(self, t):
@@ -780,7 +781,7 @@ class Episode:
             if q['t0'] - 0.3 <= t < q['t1'] + 0.4:
                 k = t - q['t0']; a = smooth((q['t1'] + 0.4 - t) / 0.4)
                 rem = max(1, math.ceil(q['t1'] - t)) if t < q['t1'] else 1
-                x, y = (W / 2, 830) if sid == 'game' else (W / 2, 520)
+                x, y = self.q_pos
                 if sid == 'game':
                     x, y = W / 2, 150
                 paste_c(fr, timer_img(clamp(k / (q['t1'] - q['t0']))), x, y, out_back((k + 0.3) / 0.4) * a)
