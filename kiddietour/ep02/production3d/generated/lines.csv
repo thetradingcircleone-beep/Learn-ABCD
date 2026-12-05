@@ -1,0 +1,102 @@
+line,shot,who,t0,t1,frame_start,frame_end,max_seconds,text,direction,wav_file
+1,01-02,elly,9.700,12.141,234,292,2.74,"Hello, little explorers!","warm, welcoming, smile in the voice",L001_elly.wav
+2,01-02,elly,12.591,15.293,303,368,3.46,Are you ready for a colourful adventure?,"rising, eager question",L002_elly.wav
+3,01-03,rio,17.743,18.938,427,456,2.9,Hi! I'm Rio!,"happy, excited",L003_rio.wav
+4,01-03,mia,20.788,22.089,500,531,1.46,Hello! I'm Mia!,"happy, excited",L004_mia.wav
+5,01-04,leo,24.139,25.874,580,622,3.44,I'm Leo! Roar!,"proud; the ""Roar!"" is a cute playful roar, not scary",L005_leo.wav
+6,01-04,gigi,27.724,29.868,666,718,2.63,And I'm Gigi! Hee hee!,"shy, then a soft giggle",L006_gigi.wav
+7,01-05,all,30.718,31.847,738,765,3.03,Yaaaaay!,"long, joyful cheer",L007_all.wav
+8,01-05,elly,33.897,37.314,815,897,3.55,"Today, we are going to learn about colours!","happy, excited",L008_elly.wav
+9,01-06,mia,37.764,39.467,907,948,2.0,Colours are everywhere!,"happy, excited",L009_mia.wav
+10,01-06,leo,39.917,41.403,959,995,2.33,I love colours!,"happy, excited",L010_leo.wav
+11,02-02,elly,53.453,56.358,1284,1354,3.2,Wow! Look at that beautiful rainbow!,"gasping wonder on ""Wow!""",L011_elly.wav
+12,02-02,gigi,56.808,58.618,1364,1408,2.04,Ooh! It's so pretty!,"dreamy, soft",L012_gigi.wav
+13,02-03,leo,59.068,61.019,1419,1465,2.25,It has so many colours!,"happy, excited",L013_leo.wav
+14,02-03,mia,61.469,63.629,1476,1528,2.46,Let's discover all the colours!,"happy, excited",L014_mia.wav
+15,02-03,rio,64.079,66.175,1539,1589,2.27,"Come on, friends! Let's go!","happy, excited",L015_rio.wav
+16,02-04,all,68.925,71.170,1655,1709,2.93,Let's go! Let's go!,energetic chant while running (slightly breathy),L016_all.wav
+17,03-02,elly,82.720,86.586,1986,2079,5.23,"Wow! Look, friends! So many things!","happy, excited",L017_elly.wav
+18,03-03,elly,88.236,91.065,2119,2187,3.73,Red! Red! This is RED!,"rhythmic, each ""Red!"" punchier than the last",L018_elly.wav
+19,03-03,leo,92.115,94.262,2212,2263,2.33,Red like an apple! Yum!,"""Yum!"" with lip-smack",L019_leo.wav
+20,03-04,mia,94.712,96.639,2274,2320,2.23,Look! A pretty red flower!,"happy, excited",L020_mia.wav
+21,03-04,rio,97.089,99.301,2331,2384,3.96,"And a red toy car! Vroom, vroom!","playful car noises ""Vroom, vroom!""",L021_rio.wav
+22,03-05,mia,101.351,103.066,2433,2475,2.02,Let's count the balloons!,"happy, excited",L022_mia.wav
+23,03-05,all,103.516,104.550,2485,2510,1.63,One!,"chorus, all five together, energetic and in rhythm",L023_all.wav
+24,03-05,all,105.300,106.226,2528,2550,1.53,Two!,"chorus, all five together, energetic and in rhythm",L024_all.wav
+25,03-05,all,106.976,107.963,2568,2592,1.57,Three!,"chorus, all five together, energetic and in rhythm",L025_all.wav
+26,03-06,mia,108.813,110.198,2613,2646,2.48,Three red balloons!,"happy, excited",L026_mia.wav
+27,03-06,gigi,111.448,113.796,2676,2732,3.3,"R, E, D. Red!","spelling: each letter clear and separate, then the word with a happy lift",L027_gigi.wav
+28,03-07,elly,115.046,116.513,2762,2797,4.7,Can you say red?,"friendly question to the viewer, slow and clear",L028_elly.wav
+29,03-08,all,119.963,120.920,2880,2903,4.69,RED!,"chorus, all five together, energetic and in rhythm",L029_all.wav
+30,04-02,mia,130.370,132.258,3130,3175,2.79,Look! Everything is BLUE!,"excited, stress the capitalised colour word",L030_mia.wav
+31,04-02,elly,133.308,136.364,3200,3274,3.84,Splish! Splash! Hee hee!,"giggly, splashing fun",L031_elly.wav
+32,04-03,rio,137.414,138.504,3299,3325,1.39,Blue like the ocean!,"happy, excited",L032_rio.wav
+33,04-03,gigi,138.954,141.325,3336,3393,2.67,"Blue fish! Swish, swish!","sing-song ""swish, swish""",L033_gigi.wav
+34,04-03,leo,141.775,144.678,3404,3473,3.07,"And a blue butterfly! Flutter, flutter!",light and fluttery,L034_leo.wav
+35,04-04,mia,145.128,147.654,3484,3545,4.43,"Blue clouds, and a blue ball, too!","happy, excited",L035_mia.wav
+36,04-04,gigi,149.704,151.283,3594,3632,1.75,Let's count the fish!,"happy, excited",L036_gigi.wav
+37,04-05,all,151.733,152.766,3643,3667,1.63,One!,"chorus, all five together, energetic and in rhythm",L037_all.wav
+38,04-05,all,153.516,154.442,3685,3708,1.53,Two!,"chorus, all five together, energetic and in rhythm",L038_all.wav
+39,04-05,all,155.192,156.180,3726,3749,1.69,Three!,"chorus, all five together, energetic and in rhythm",L039_all.wav
+40,04-05,gigi,157.030,158.356,3770,3802,2.32,Three blue fish!,"happy, excited",L040_gigi.wav
+41,04-06,rio,159.606,161.046,3832,3866,2.54,"B, L, U, E. Blue!","spelling: each letter clear and separate, then the word with a happy lift",L041_rio.wav
+42,04-06,mia,162.296,163.636,3896,3928,4.55,Can you say blue?,"friendly question to the viewer, slow and clear",L042_mia.wav
+43,04-07,all,167.086,168.104,4011,4035,4.76,BLUE!,"chorus, all five together, energetic and in rhythm",L043_all.wav
+44,05-02,gigi,177.554,179.470,4262,4308,2.22,Yellow like the sunshine!,"happy, excited",L044_gigi.wav
+45,05-02,elly,179.920,181.569,4319,4359,2.93,Yay! YELLOW!,"excited, stress the capitalised colour word",L045_elly.wav
+46,05-03,leo,183.019,184.795,4393,4436,2.08,A yummy yellow banana!,"happy, excited",L046_leo.wav
+47,05-03,mia,185.245,187.869,4447,4510,2.92,"And bright, twinkly yellow stars!","happy, excited",L047_mia.wav
+48,05-03,rio,188.319,190.256,4521,4567,3.73,"Big yellow sunflowers, too!","happy, excited",L048_rio.wav
+49,05-04,leo,192.306,194.183,4616,4661,2.18,Let's count the stars!,"happy, excited",L049_leo.wav
+50,05-04,all,194.633,195.667,4672,4697,1.63,One!,"chorus, all five together, energetic and in rhythm",L050_all.wav
+51,05-04,all,196.417,197.343,4715,4737,1.53,Two!,"chorus, all five together, energetic and in rhythm",L051_all.wav
+52,05-04,all,198.093,199.080,4755,4779,1.66,Three!,"chorus, all five together, energetic and in rhythm",L052_all.wav
+53,05-05,leo,199.930,201.734,4799,4843,2.9,Three yellow stars!,"happy, excited",L053_leo.wav
+54,05-05,mia,202.984,206.488,4873,4957,4.47,"Y, E, L, L, O, W. Yellow!","spelling: each letter clear and separate, then the word with a happy lift",L054_mia.wav
+55,05-06,rio,207.738,208.855,4987,5014,4.36,Can you say yellow?,"friendly question to the viewer, slow and clear",L055_rio.wav
+56,05-07,all,212.305,213.389,5096,5122,4.74,YELLOW!,"chorus, all five together, energetic and in rhythm",L056_all.wav
+57,06-02,leo,222.839,225.219,5349,5406,3.18,Wheee! Soft green grass!,"gleeful ""Wheee!""",L057_leo.wav
+58,06-02,elly,226.169,228.807,5429,5492,2.88,Green! Green! Green!,"happy, excited",L058_elly.wav
+59,06-03,mia,229.257,230.813,5503,5541,1.86,Green like the trees!,"happy, excited",L059_mia.wav
+60,06-03,rio,231.263,233.952,5551,5616,2.99,"Look! A little green frog! Ribbit, ribbit!","croaky playful ""Ribbit, ribbit!""",L060_rio.wav
+61,06-03,gigi,234.402,236.427,5627,5675,3.85,And green leaves falling down!,"happy, excited",L061_gigi.wav
+62,06-04,rio,238.477,239.852,5724,5757,1.67,Let's count the frogs!,"happy, excited",L062_rio.wav
+63,06-04,all,240.302,241.335,5768,5793,1.63,One!,"chorus, all five together, energetic and in rhythm",L063_all.wav
+64,06-04,all,242.085,243.011,5811,5833,1.53,Two!,"chorus, all five together, energetic and in rhythm",L064_all.wav
+65,06-04,all,243.761,244.749,5851,5875,1.59,Three!,"chorus, all five together, energetic and in rhythm",L065_all.wav
+66,06-05,rio,245.599,246.818,5895,5925,2.32,Three green frogs!,"happy, excited",L066_rio.wav
+67,06-05,leo,248.068,250.590,5955,6015,3.48,"G, R, E, E, N. Green!","spelling: each letter clear and separate, then the word with a happy lift",L067_leo.wav
+68,06-06,elly,251.840,253.323,6045,6081,4.71,Can you say green?,"friendly question to the viewer, slow and clear",L068_elly.wav
+69,06-07,all,256.773,257.881,6164,6190,4.78,GREEN!,"chorus, all five together, energetic and in rhythm",L069_all.wav
+70,07-01,rio,262.731,264.366,6307,6346,3.43,"Now, let's play a colour game!","happy, excited",L070_rio.wav
+71,07-01,mia,266.316,268.203,6393,6438,2.83,Look at these four things!,"happy, excited",L071_mia.wav
+72,07-02,rio,269.453,270.830,6468,6501,4.8,Can you find something RED?,"bright question, rising at the end",L072_rio.wav
+73,07-03,mia,274.480,276.983,6589,6649,6.27,That's right! The apple is RED!,"excited, stress the capitalised colour word",L073_mia.wav
+74,07-04,mia,281.033,282.978,6746,6792,5.32,Can you find something BLUE?,"bright question, rising at the end",L074_mia.wav
+75,07-05,elly,286.628,288.952,6880,6936,6.12,Yes! The fish is BLUE!,"excited, stress the capitalised colour word",L075_elly.wav
+76,07-06,leo,293.002,294.848,7033,7077,5.25,Can you find something YELLOW?,"bright question, rising at the end",L076_leo.wav
+77,07-07,gigi,298.498,300.589,7165,7215,5.85,Hooray! The sun is YELLOW!,"excited, stress the capitalised colour word",L077_gigi.wav
+78,07-08,gigi,304.639,306.317,7312,7353,5.11,Can you find something GREEN?,"bright question, rising at the end",L078_gigi.wav
+79,07-09,rio,309.967,312.274,7440,7496,4.48,Great job! The frog is GREEN!,"excited, stress the capitalised colour word",L079_rio.wav
+80,07-10,elly,314.724,316.995,7554,7609,6.03,You are a colour superstar!,"proud, warm praise",L080_elly.wav
+81,07b-01,elly,321.945,325.605,7728,7816,4.6,It's rhyme time! Let's say a colour rhyme!,"sing-song, upbeat",L081_elly.wav
+82,07b-02,leo,326.855,329.811,7846,7916,3.86,"Red is an apple, crunchy and sweet!","happy, excited",L082_leo.wav
+83,07b-02,mia,330.861,333.758,7942,8011,3.69,"Blue is the ocean, splashing my feet!","happy, excited",L083_mia.wav
+84,07b-03,gigi,334.808,337.795,8036,8108,3.89,"Yellow is the sunshine, warm and bright!","happy, excited",L084_gigi.wav
+85,07b-03,rio,338.845,341.925,8133,8207,3.8,"Green is the grass, so soft and light!","happy, excited",L085_rio.wav
+86,07b-04,all,342.975,345.610,8232,8296,3.93,"Colours, colours, everywhere!","chorus, all five together, energetic and in rhythm",L086_all.wav
+87,07b-04,elly,347.060,349.211,8330,8382,2.89,Now you say it with us!,"inviting, encouraging",L087_elly.wav
+88,07b-05,all,350.261,353.488,8407,8485,4.79,"Red is an apple, crunchy and sweet!","chorus, all five together, energetic and in rhythm",L088_all.wav
+89,07b-06,all,355.338,358.475,8529,8604,4.71,"Blue is the ocean, splashing my feet!","chorus, all five together, energetic and in rhythm",L089_all.wav
+90,07b-07,all,360.325,363.654,8649,8729,4.92,"Yellow is the sunshine, warm and bright!","chorus, all five together, energetic and in rhythm",L090_all.wav
+91,07b-08,all,365.504,368.983,8773,8857,5.05,"Green is the grass, so soft and light!","chorus, all five together, energetic and in rhythm",L091_all.wav
+92,07b-09,all,370.833,373.467,8901,8964,5.92,"Colours, colours, everywhere!","chorus, all five together, energetic and in rhythm",L092_all.wav
+93,08-01,elly,380.417,383.564,9131,9207,3.83,We learned so many beautiful colours today!,"happy, a little reflective",L093_elly.wav
+94,08-02,leo,384.514,385.366,9229,9250,1.65,Red!,"happy, excited",L094_leo.wav
+95,08-02,mia,386.316,386.933,9273,9287,1.42,Blue!,"happy, excited",L095_mia.wav
+96,08-02,gigi,387.883,388.780,9310,9332,1.7,Yellow!,"happy, excited",L096_gigi.wav
+97,08-02,rio,389.730,390.533,9355,9374,1.92,Green!,"happy, excited",L097_rio.wav
+98,08-03,all,391.983,393.830,9409,9453,4.57,Learning is FUN!,"chorus, all five together, energetic and in rhythm",L098_all.wav
+99,08-04,mia,396.780,398.766,9524,9571,2.29,Thank you for playing with us!,heartfelt,L099_mia.wav
+100,08-04,elly,399.216,402.532,9582,9662,3.53,"See you next time, little explorers!",warm goodbye,L100_elly.wav
+101,08-05,all,402.982,404.244,9673,9703,4.11,Bye-bye!,cheerful chorus goodbye,L101_all.wav

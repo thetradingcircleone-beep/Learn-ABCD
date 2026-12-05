@@ -1,0 +1,67 @@
+shot,scene,t0,t1,frame_start,frame_end,seconds,set,cast,camera,transition
+01-01,01,0.0,6.6,1,158,6.6,intro,,"Wide establishing shot, 24mm. Slow crane down from the rainbow sky through floating bubbles, settling on the logo floating above the garden.",Camera tilts down with the departing logo (motivated tilt) into the garden path.
+01-02,01,6.6,16.2,159,389,9.6,intro,elly,"Medium-wide, 35mm, eye level with Elly. Track left with her walk-in, ease into a medium close-up as she stops and faces camera. Gentle push-in during her second line.",Cut on action: Elly turns her head to screen left as Rio is heard arriving.
+01-03,01,16.2,22.4,390,538,6.2,intro,elly rio mia,"Medium two-shot widening to a three-shot, 35mm. Camera trucks slightly left to make room as each friend arrives.",Whip pan right toward the sound of a roar.
+01-04,01,22.4,30.5,539,732,8.1,intro,elly rio mia leo gigi,"Medium shot on Leo, then pan/truck right to Gigi and pull back to a full five-character wide shot.",Straight cut to a lower angle for the cheer.
+01-05,01,30.5,37.6,733,902,7.1,intro,elly rio mia leo gigi,"Low-angle wide (28mm) for the jump, small camera shake on the landing, then slow push toward Elly as she speaks.",Cut to a closer two-shot.
+01-06,01,37.6,42.4,903,1018,4.8,intro,elly rio mia leo gigi,"Medium shot on Mia and Leo (40mm), rack focus from Mia to Leo as he answers.",Camera tilts up to the sky for the title.
+01-07,01,42.4,48.5,1019,1164,6.1,intro,elly rio mia leo gigi,Tilt up from the group to the sky; title card fills the frame. Rainbow iris wipe at 47.5 s.,Rainbow iris wipe (circle closes with rainbow rings) into Scene 2.
+02-01,02,48.5,53.4,1165,1282,4.9,meadow,elly rio mia leo gigi,"Wide shot from behind the group (over-the-shoulder group shot), slow tilt up to the sky as the rainbow appears.",Cut to a low angle on Elly.
+02-02,02,53.4,59.0,1283,1416,5.6,meadow,elly gigi mia,Low-angle medium close-up on Elly (50mm) with the rainbow behind her; pan to Gigi for her line.,Cut to a three-shot.
+02-03,02,59.0,66.5,1417,1596,7.5,meadow,elly rio mia leo gigi,"Medium-wide group shot (35mm), gentle pan following each speaker: Leo, Mia, then Rio.",Cut on action as everyone starts running.
+02-04,02,66.5,72.0,1597,1728,5.5,meadow,elly rio mia leo gigi,"Side tracking shot (dolly running alongside), 35mm, background parallax.",Continuous camera move into the next shot.
+02-05,02,72.0,77.1,1729,1850,5.1,meadow,elly rio mia leo gigi,"Camera swings around to a front tracking shot, then the characters run past camera toward the rainbow; rainbow iris wipe at 76.1 s.",Rainbow iris wipe into Scene 3.
+03-01,03,77.1,82.6,1851,1982,5.5,red,elly rio mia leo gigi,"Wide establishing shot of the red garden (28mm), slow push-in as the friends walk in.",Cut to a medium shot on Elly.
+03-02,03,82.6,88.1,1983,2114,5.5,red,elly rio mia,Medium shot (40mm) on Elly next to the balloons; at 87.0 s cut-in to a close-up of the trunk touching a balloon.,Cut to a low angle as the RED word appears.
+03-03,03,88.1,94.6,2115,2270,6.5,red,elly leo,"Medium close-up on Elly (50mm), then pan right to Leo for his jump; follow his jump with a small camera tilt.",Cut to Mia by the flowers.
+03-04,03,94.6,101.2,2271,2429,6.6,red,mia rio gigi,"Medium on Mia smelling a flower, then pan to Rio and the toy car (dolly alongside the car).",Cut to the group facing the balloons.
+03-05,03,101.2,108.7,2430,2609,7.5,red,elly rio mia leo gigi,Medium-wide group shot (35mm) framed with the three red balloons; small push-in on each count.,Cut to Gigi.
+03-06,03,108.7,114.9,2610,2758,6.2,red,mia gigi elly,"Medium on Mia, then medium close-up on Gigi with the letters appearing beside her head.",Cut to Elly in close-up facing camera.
+03-07,03,114.9,119.9,2759,2878,5.0,red,elly,Close-up on Elly looking straight into the lens (50mm). Slow push-in during the pause.,Cut to the group on the answer.
+03-08,03,119.9,124.8,2879,2995,4.9,red,elly rio mia leo gigi,"Wide group shot (28mm), low angle, camera bounce on the landing; iris wipe at 123.8 s.",Rainbow iris wipe into Scene 4.
+04-01,04,124.8,130.3,2996,3127,5.5,ocean,elly rio mia leo gigi,"Wide establishing shot of the beach (24mm), crane down from the sky to the water line.",Cut to Mia.
+04-02,04,130.3,137.3,3128,3295,7.0,ocean,mia elly,"Medium on Mia (40mm), then a low water-level shot on Elly as she splashes; droplets fly toward the lens.",Cut to Rio at the shoreline.
+04-03,04,137.3,145.0,3296,3480,7.7,ocean,rio gigi leo,"Medium on Rio, whip pan to the leaping fish, then medium on Leo chasing a butterfly.",Cut to Mia and Gigi near the ball.
+04-04,04,145.0,151.6,3481,3638,6.6,ocean,mia gigi elly,"Medium-wide (35mm). Tilt up to the clouds on ""Blue clouds"", tilt down to the ball.",Cut to the group facing the sea.
+04-05,04,151.6,159.5,3639,3828,7.9,ocean,elly rio mia leo gigi,Wide group shot with three fish in the water (28mm); small push-in on each count.,Cut to Rio.
+04-06,04,159.5,167.0,3829,4008,7.5,ocean,rio mia,"Medium on Rio with letters, then close-up on Mia facing camera for the question and pause.",Cut to the group for the answer.
+04-07,04,167.0,172.0,4009,4128,5.0,ocean,elly rio mia leo gigi,"Wide low angle, camera bounce; iris wipe at 171.0 s.",Rainbow iris wipe into Scene 5.
+05-01,05,172.0,177.5,4129,4260,5.5,yellow,elly rio mia leo gigi,"Wide establishing shot (24mm), the sun rising behind sunflowers, slow push-in.",Cut to Gigi.
+05-02,05,177.5,183.0,4261,4392,5.5,yellow,gigi elly,"Low angle on Gigi (35mm) with the sun behind her, then medium on Elly.",Cut to the picnic cloth.
+05-03,05,183.0,192.2,4393,4613,9.2,yellow,leo mia rio,"Medium on Leo holding a banana, pan up to Mia under the stars, then dolly to Rio at the sunflowers.",Cut to the group.
+05-04,05,192.2,199.9,4614,4798,7.7,yellow,elly rio mia leo gigi,Wide group shot with three stars in the sky (28mm); push-in per count.,Cut to Mia.
+05-05,05,199.9,207.6,4799,4982,7.7,yellow,leo mia,"Medium on Leo, then medium on Mia with letters (40mm).",Cut to Rio facing camera.
+05-06,05,207.6,212.25,4983,5094,4.65,yellow,rio,"Close-up on Rio facing the lens (50mm), slow push-in.",Cut to the group.
+05-07,05,212.25,217.2,5095,5213,4.95,yellow,elly rio mia leo gigi,Wide low angle; iris wipe at 216.2 s.,Rainbow iris wipe into Scene 6.
+06-01,06,217.2,222.7,5214,5345,5.5,forest,elly rio mia leo gigi,Dolly forward through the trees (24mm) into the clearing.,Cut to Leo.
+06-02,06,222.7,229.2,5346,5501,6.5,forest,leo elly,"Medium following Leo's hops (35mm), then medium close-up on Elly.",Cut to Mia.
+06-03,06,229.2,238.4,5502,5722,9.2,forest,mia rio gigi,"Medium on Mia looking up at a tree, then low shot at frog level as Rio crouches; finally Gigi with leaves falling around her.",Cut to the group by the pond.
+06-04,06,238.4,245.5,5723,5892,7.1,forest,elly rio mia leo gigi,"Wide group shot at the pond with three frogs (28mm), push-in per count.",Cut to Rio and Leo.
+06-05,06,245.5,251.7,5893,6041,6.2,forest,rio leo,"Medium on Rio, then medium on Leo with letters.",Cut to Elly facing camera.
+06-06,06,251.7,256.7,6042,6161,5.0,forest,elly,"Close-up on Elly facing the lens, slow push-in.",Cut to the group.
+06-07,06,256.7,261.7,6162,6281,5.0,forest,elly rio mia leo gigi,Wide low angle; iris wipe at 260.7 s.,Rainbow iris wipe into Scene 7.
+07-01,07,261.7,269.3,6282,6463,7.6,quiz,elly rio mia leo gigi,"Wide stage shot (28mm), then push in as the four cards pop up.",Cut to Rio facing camera.
+07-02,07,269.3,274.4,6464,6586,5.1,quiz,rio,"Medium close-up on Rio facing the lens, cards visible beside him.",Cut to the cards and Mia.
+07-03,07,274.4,280.9,6587,6742,6.5,quiz,elly rio mia leo gigi,"Medium on the apple card, pull back to the group celebrating.",Cut to Mia facing camera.
+07-04,07,280.9,286.5,6743,6876,5.6,quiz,mia,Medium close-up on Mia facing the lens.,Cut to the fish card.
+07-05,07,286.5,292.9,6877,7030,6.4,quiz,elly rio mia leo gigi,"Medium on Elly next to the fish card, pull back to the group.",Cut to Leo facing camera.
+07-06,07,292.9,298.4,7031,7162,5.5,quiz,leo,Medium close-up on Leo facing the lens.,Cut to the sun card.
+07-07,07,298.4,304.5,7163,7308,6.1,quiz,elly rio mia leo gigi,"Medium on Gigi next to the sun card, pull back.",Cut to Gigi facing camera.
+07-08,07,304.5,309.9,7309,7438,5.4,quiz,gigi,Medium close-up on Gigi facing the lens (her head enters frame from above).,Cut to the frog card.
+07-09,07,309.9,314.6,7439,7550,4.7,quiz,elly rio mia leo gigi,"Medium on Rio next to the frog card, pull back.",Cut to Elly facing camera.
+07-10,07,314.6,320.9,7551,7702,6.3,quiz,elly rio mia leo gigi,"Medium on Elly, then crane up as stars spin around the group; iris wipe at 319.9 s.",Rainbow iris wipe into Scene 7b.
+07b-01,07b,320.9,326.7,7703,7841,5.8,stage,elly rio mia leo gigi,"Wide stage shot (28mm), lights on the beat.",Cut to Leo.
+07b-02,07b,326.7,334.7,7842,8033,8.0,stage,leo mia,"Medium on Leo under the red spotlight, then Mia under the blue spotlight.",Cut to Gigi.
+07b-03,07b,334.7,342.8,8034,8227,8.1,stage,gigi rio,"Medium on Gigi under the yellow spotlight, then Rio under the green spotlight.",Cut to the group.
+07b-04,07b,342.8,350.1,8228,8402,7.3,stage,elly rio mia leo gigi,"Wide group, then push in on Elly facing camera.",Cut to the group sing-along.
+07b-05,07b,350.1,355.2,8403,8525,5.1,stage,elly rio mia leo gigi,"Wide group facing camera (28mm), gentle sway with the beat.",Continuous.
+07b-06,07b,355.2,360.2,8526,8645,5.0,stage,elly rio mia leo gigi,"Same framing, slow truck left.",Continuous.
+07b-07,07b,360.2,365.4,8646,8770,5.2,stage,elly rio mia leo gigi,"Same framing, slow truck right.",Continuous.
+07b-08,07b,365.4,370.7,8771,8897,5.3,stage,elly rio mia leo gigi,"Same framing, push in.",Continuous.
+07b-09,07b,370.7,376.9,8898,9046,6.2,stage,elly rio mia leo gigi,Crane up and pull back for a big finish; iris wipe at 375.9 s.,Rainbow iris wipe into Scene 8.
+08-01,08,376.9,384.4,9047,9226,7.5,finale,elly rio mia leo gigi,"Wide (24mm) from behind as the giant rainbow appears, then orbit around to the front.",Cut to the recap.
+08-02,08,384.4,391.8,9227,9403,7.4,finale,elly rio mia leo gigi,"Quick medium shots on each speaker (Leo, Mia, Gigi, Rio), then pull back to the group.",Cut to a low angle.
+08-03,08,391.8,396.7,9404,9521,4.9,finale,elly rio mia leo gigi,"Low-angle wide (24mm), camera bounce on the jump.",Cut to a medium shot.
+08-04,08,396.7,402.9,9522,9670,6.2,finale,elly rio mia leo gigi,"Medium on Mia, then medium close-up on Elly facing the lens.",Cut to the wide shot.
+08-05,08,402.9,408.0,9671,9792,5.1,finale,elly rio mia leo gigi,"Wide group shot, slow pull-back.",Continuous pull-back.
+08-06,08,408.0,414.0,9793,9936,6.0,finale,elly rio mia leo gigi,Pull back to an extreme wide shot; logo fills the frame.,Fade to white (end of episode).

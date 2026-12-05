@@ -47,6 +47,8 @@ This is a **2.5D cutout animation** built from your 2D character art. It is not 
 - Elly's trunk cannot move on its own, because the art is one piece.
 - Voices are neural TTS styled to sound like cartoons. They are clear and natural-sounding, but they are not voice actors.
 
+**The full 3D production pipeline is in [`production3d/`](production3d/README.md).** It includes a 66-shot list, a character bible, voice prompts, Rhubarb lip-sync and Blender scripts.
+
 To reach a fully rigged, lip-synced 3D "TV-studio" version, use this package as the **animatic and timing master**. `SCRIPT.md` gives exact timings, the `.srt` gives the dialogue and the stems are ready for replacement.
 1. **Voices:** Record voice actors, or use a premium character-voice service, to replace `build/stem_dialogue.wav` line by line. The timings are in `build/timeline.json`.
 2. **3D characters:** Make turnaround sheets from the reference images, then create rigged 3D models, or use an image-to-video tool with character reference locking.
