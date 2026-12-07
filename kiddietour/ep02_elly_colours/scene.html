@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KiddieTour Episode 2 – Elly's Rainbow of Colours</title>
+<meta name="claude:search" content="A 3-minute animated preschool cartoon that plays in the browser with sound: KiddieTour Episode 2. Elly, a baby blue elephant in a yellow and blue star cap and yellow bandana, wakes up in a jungle mushroom house, sees a rainbow and goes on a colour adventure: a red apple, yellow sunflowers, a blue butterfly by a river, a green forest, an orange, purple lavender and pink butterflies, then names all the colours of the rainbow and waves goodbye. A colour-learning video for toddlers.">
+<style>
+  @font-face { font-family: 'Fredoka'; src: url('Fredoka.ttf'); font-weight: 300 700; }
+  html, body { margin: 0; height: 100%; background: #142a4a; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font-family: 'Fredoka', system-ui, sans-serif; }
+  #c { width: 100vw; height: 56.25vw; max-height: 100vh; max-width: 177.78vh; display: block; }
+  #ui { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+  #play { font: 600 28px 'Fredoka', system-ui, sans-serif; color: #fff; background: #2a6fe0; border: 0; border-radius: 999px;
+          padding: 18px 40px; box-shadow: 0 8px 0 #163f94, 0 14px 30px rgba(0,0,0,.3); cursor: pointer; }
+  #play:active { transform: translateY(4px); box-shadow: 0 4px 0 #163f94; }
+  body.render #ui { display: none; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<div id="ui"><button id="play">▶ Play Episode 2</button></div>
+<audio id="aud" preload="auto" src="build/mix.mp3"></audio>
+<script>const TL = /*TIMELINE*/null;</script>
+<script src="elly.js"></script>
+<script src="scenes_a.js"></script>
+<script src="scenes_b.js"></script>
+<script>
+MOUTH = TL.mouth;
+const DUR = TL.dur;
+window.ready = (document.fonts ? document.fonts.load('700 100px Fredoka').then(() => document.fonts.ready) : Promise.resolve()).then(() => true);
+if (location.search.includes('render')) document.body.classList.add('render');
+else {
+  const aud = document.getElementById('aud'), btn = document.getElementById('play');
+  window.ready.then(() => render(2.2));
+  let t0 = null;
+  btn.onclick = () => {
+    document.getElementById('ui').style.display = 'none';
+    aud.currentTime = 0; t0 = performance.now();
+    aud.play().catch(() => {});
+    const tick = () => {
+      const t = aud.paused || !aud.duration ? (performance.now() - t0) / 1000 : aud.currentTime;
+      render(Math.min(t, DUR - 0.01));
+      if (t < DUR) requestAnimationFrame(tick); else { btn.textContent = '↻ Play again'; document.getElementById('ui').style.display = 'flex'; }
+    };
+    tick();
+  };
+}
+</script>
+</body>
+</html>
