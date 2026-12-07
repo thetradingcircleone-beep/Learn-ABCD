@@ -34,9 +34,14 @@ Elly is a **fully procedural, rigged character** drawn in `scene.html`. She is n
 - **Body:** legs lift in a walk cycle and the waving foot shows her sole. Her head tilts and bobs, she breathes, her tail wags, and she squashes and stretches.
 - **Look:** soft "clay-3D" shading with radial key light, golden rim light and contact shadows.
 
-She follows the written design: **sky-blue skin, big sparkling brown eyes, pink cheeks, big floppy pink-lined ears, curly trunk, chubby legs with white toenails, a little tail and a yellow-and-blue baseball cap**. The cap has a blue brim, a blue button and a star badge.
+**Her look matches the reference image:**
+- grey skin with big pink-lined floppy ears and pink cheeks
+- big sparkling dark red-brown eyes with white highlights
+- a curly, wrinkled trunk
+- chubby legs with white toenails and a little tail
+- a **yellow party hat with orange and teal stripes**, a bent curly tip and a ruffled sky-blue brim
 
-> The supplied reference photo shows a grey elephant in a striped party hat. The text brief asked for sky-blue skin and a baseball cap, so the brief was followed. The face, eyes, cheeks and ears follow the photo. To switch her colours or hat, change `SK` and `CAP` at the top of the palette section in `scene.html`.
+The hat's tip bounces as she moves. Her palette is `SK` in `scene.html`, and the hat is the "party hat" block in `drawElly`.
 
 ## Elly's voice (new for this scene)
 
