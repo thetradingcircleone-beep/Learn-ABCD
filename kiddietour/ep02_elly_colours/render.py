@@ -59,7 +59,7 @@ def main():
         mp4 = os.path.join(OUT, NAME + '.mp4')
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS), '-i', os.path.join(fd, '%05d.jpg'),
                         '-i', os.path.join(BUILD, 'mix.wav'), '-i', os.path.join(OUT, 'kiddietour_ep02.en.srt'),
-                        '-map', '0:v', '-map', '1:a', '-map', '2:s', '-c:v', 'libx264', '-preset', 'slow', '-crf', os.environ.get('CRF', '21'),
+                        '-map', '0:v', '-map', '1:a', '-map', '2:s', '-c:v', 'libx264', '-preset', 'slow', '-crf', os.environ.get('CRF', '24'),
                         '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-c:s', 'mov_text', '-metadata:s:s:0', 'language=eng',
                         '-movflags', '+faststart', '-t', str(dur), mp4], check=True)
         print(mp4, os.path.getsize(mp4) // 1e6, 'MB')
